@@ -29,8 +29,8 @@ jobs:
       - name: Validate browser demo
         run: |
           test -s web/index.html
-          grep -q "function transform" web/index.html
-          grep -q "CryptoLab" web/index.html
+          grep -q "function deterministicMillerRabin64" web/index.html
+          grep -q "function downloadCsv" web/index.html
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
